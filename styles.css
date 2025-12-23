@@ -1,0 +1,146 @@
+:root {
+  --c1: #fff;
+  --c2: #22d1ee;
+  --c3: #3d5af1;
+  --c4: #ededed;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 100px;
+  width: 1440px;
+  height: 920px;
+  background: linear-gradient(180deg, var(--c2) 0%, var(--c3) 100%);
+}
+
+header {
+  height: 48px;
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 48px;
+  text-align: center;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c1);
+  margin-bottom: 20px;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  width: 960px;
+  height: 500px;
+  background: var(--c1);
+  box-shadow: 6px 6px 30px rgba(0, 0, 0, 0.15);
+  border-radius: 40px;
+  background-color: var(--c1);
+}
+
+.carousel {
+  position: relative;
+  width: 720px;
+  height: 368px;
+}
+
+.left-arrow {
+  left: 0;
+  top: 50%;
+  position: absolute;
+  transform: translateY(-50%);
+}
+
+.right-arrow {
+  right: 0;
+  top: 50%;
+  position: absolute;
+  transform: translateY(-50%);
+}
+
+.carousel__img {
+  width: 100%;
+}
+
+.hidden-images {
+  display: none;
+}
+
+.firstImg {
+  width: 144px;
+  height: 192px;
+  position: absolute;
+  top: 18%;
+  left: 10%;
+}
+
+.thirdImg {
+  width: 144px;
+  height: 192px;
+  position: absolute;
+  top: 18%;
+  right: 10%;
+}
+
+.secondImg {
+  width: 192x;
+  height: 256px;
+  position: absolute;
+  right: 50%;
+  top: 45%;
+  transform: translate(50%, -50%);
+}
+
+.track {
+  margin-top: 10px;
+  position: absolute;
+  top: 80%;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.track__dot {
+  background-color: var(--c4);
+  width: 8px;
+  height: 8px;
+  display: inline-block;
+  border-radius: 50%;
+}
+.track__dot:first-child {
+  margin: 0;
+}
+
+.marked {
+  width: 24px;
+  background-color: var(--c3);
+  border-radius: 20%;
+}
+
+.main__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  width: 305px;
+  height: 56px;
+  top: 80%;
+  background: linear-gradient(180deg, var(--c2) 0%, var(--c3) 100%);
+  border-radius: 49px;
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 30px;
+  text-align: center;
+  color: var(--c1);
+}
